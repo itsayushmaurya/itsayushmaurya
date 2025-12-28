@@ -1,3 +1,12 @@
+<p align="center">
+  <img 
+    src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3c3MzR2bm85NzJid2duMGJmNmJ2M3FuZzMzdWlrNmlkcHBpeHVsbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WeErxmPqHqaXYkPFxC/giphy.gif"
+    width="100%"
+    alt="banner gif"
+  />
+</p>
+
+
 # 💫 About Me:
 🔭 Working on<br>AI/ML projects, full-stack apps, and real-world automation systems<br><br>👯 Collaborate on<br>Open-source in AI, ML, data engineering<br><br>🌱 Learning<br>DSA, deep learning, system design, and MLOps<br><br>💬 Ask me about<br>Python, ML, Computer Vision<br><br>⚡ Fun fact<br>I debug code longer than my laptop survives ☕💻
 
